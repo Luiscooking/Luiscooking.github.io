@@ -1,0 +1,107 @@
+    <!DOCTYPE html>
+<html lang="es">
+<head>
+    <link rel="stylesheet" href="style.css">
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Portafolio Profesional | Gerardo</title>
+</head>
+<body>
+
+    <header>
+        <h1>Gerardo</h1>
+        <p>Desarrollador Web Full-Stack</p>
+        <button id="menu-toggle" aria-label="Abrir menú">☰</button>
+        <button id="theme-toggle" aria-label="Cambiar tema">🌙</button>
+
+        <nav>
+            <ul>
+                <li><a href="#sobre-mi">Sobre Mí</a></li>
+                <li><a href="#educacion">Educación</a></li>
+                <li><a href="#tecnologias">Tecnologías</a></li>
+                <li><a href="#proyectos">Proyectos</a></li>
+                <li><a href="#contacto">Contacto</a></li>
+            </ul>
+        </nav>
+    </header>
+
+    <main>
+        
+        <section id="sobre-mi">
+            <h2>Sobre Mí</h2>
+            <img src="perfil.jpg" alt="Foto de perfil de Gerardo" width="200" height="200">
+            <p>¡Hola mi nombre es Luis Saucedo, estudiante de la materia de Programación Web Full-Stack. Estoy cursando el nuevo programa educativo Ingeniería en Sistemas Electróncios Inteligentes, que consiste en materias nuevas como Aprendizaje de Máquina, Aprendizaje Profundo, IoT, Visión Artificial, entre otras. Me gustaría construir proyectos relacionados a mi plan de estudio.</p>
+        </section>
+
+        <section id="educacion">
+            <h2>Historial Educativo</h2>
+            <ol>
+                <li>Estudiante de Programación Web Full-Stack (Actualidad)</li>
+                <li>Curso "Python for Everybody" en Coursera (Actualidad)</li>
+                <li>Prácticas en IoT y Aprendizaje Profundo</li>
+            </ol>
+        </section>
+
+        <section id="tecnologias">
+            <h2>Tecnologías Dominadas</h2>
+            <dl>
+                <dt>Backend</dt>
+                <dd>Node.js, Express Framework</dd>
+                
+                <dt>Bases de Datos</dt>
+                <dd>PostgreSQL (básico)</dd>
+                
+                <dt>Lenguajes y Herramientas</dt>
+                <dd>JavaScript, Python, Git, GitHub</dd>
+                
+                <dt>Hardware / IoT</dt>
+                <dd>ESP32-S3, Arduino, MQTT, BLE</dd>
+            </dl>
+        </section>
+
+        <section id="proyectos">
+            <h2>Proyectos Destacados</h2>
+            
+            <article>
+                <h3>Sistema de Monitoreo IoT con MQTT y BLE</h3>
+                <p>Implementación de un sistema de comunicación y registro de datos utilizando el microcontrolador ESP32-S3-WROOM-1.</p>
+            </article>
+
+            <article>
+                <h3>Dashboard de Monitoreo de Sensores en Tiempo Real</h3>
+                <p>Aplicación web Full-Stack que visualiza métricas capturadas por microcontroladores ESP32 mediante WebSockets y MQTT. Incluye un historial de datos almacenado en PostgreSQL y una interfaz responsiva para monitoreo remoto.</p>
+            </article>
+        </section>
+
+        <section id="contacto">
+            <h2>Contáctame</h2>
+            <form action="#" method="POST">
+                <div>
+                    <label for="nombre">Nombre completo:</label>
+                    <input type="text" id="nombre" name="nombre" placeholder="Tu nombre" required>
+                </div>
+                <br>
+                <div>
+                    <label for="email">Correo electrónico:</label>
+                    <input type="email" id="email" name="email" placeholder="tu@correo.com" required>
+                </div>
+                <br>
+                <div>
+                    <label for="mensaje">Mensaje:</label>
+                    <textarea id="mensaje" name="mensaje" rows="4" placeholder="Escribe tu mensaje aquí..." required></textarea>
+                </div>
+                <br>
+                <div id="mensaje-error" style="color: red; margin-bottom: 10px;"></div>
+                <button type="submit">Enviar Mensaje</button>
+            </form>
+        </section>
+
+    </main>
+
+    <footer>
+        <p>&copy; 2026 Gerardo. Todos los derechos reservados.</p>
+    </footer>
+
+<script src="script.js"></script>
+</body>
+</html>

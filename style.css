@@ -1,0 +1,191 @@
+/* Variables de colores y fuentes */
+:root {
+    --color-primario: #2563eb; /* Azul profesional */
+    --color-secundario: #1e293b; /* Azul oscuro para texto/fondos */
+    --color-fondo: #f8fafc;
+    --color-texto: #334155;
+    --fuente-principal: 'Segoe UI', Tahoma, Geneva, Verdana, sans-serif;
+}
+
+/* Estilos Generales */
+body {
+    font-family: var(--fuente-principal);
+    line-height: 1.6;
+    color: var(--color-texto);
+    background-color: var(--color-fondo);
+    margin: 0;
+    padding: 0;
+}
+
+/* Encabezado y Navegación (Flexbox) */
+header {
+    background-color: var(--color-secundario);
+    color: white;
+    padding: 1rem 5%;
+    text-align: center;
+}
+
+header h1 {
+    margin: 0;
+    color: var(--color-primario);
+}
+
+nav ul {
+    display: flex; /* Requerimiento: Flexbox */
+    justify-content: center;
+    list-style: none;
+    padding: 0;
+    gap: 20px;
+}
+
+nav a {
+    color: white;
+    text-decoration: none;
+    font-weight: bold;
+    transition: color 0.3s ease;
+}
+
+nav a:hover {
+    color: var(--color-primario);
+}
+
+/* Secciones */
+main {
+    padding: 2rem 5%;
+    max-width: 1000px;
+    margin: auto;
+}
+
+section {
+    margin-bottom: 3rem;
+    background: white;
+    padding: 2rem;
+    border-radius: 10px;
+    box-shadow: 0 4px 6px -1px rgb(0 0 0 / 0.1);
+}
+
+/* Galería de Proyectos (CSS Grid) */
+#proyectos {
+    display: grid; /* Requerimiento: CSS Grid */
+    grid-template-columns: repeat(auto-fit, minmax(300px, 1fr));
+    gap: 20px;
+}
+
+article {
+    border: 1px solid #e2e8f0;
+    padding: 1.5rem;
+    border-radius: 8px;
+    transition: transform 0.2s;
+}
+
+article:hover {
+    transform: translateY(-5px);
+}
+
+/* Formulario */
+form {
+    display: flex;
+    flex-direction: column;
+    gap: 15px;
+}
+
+input, textarea {
+    padding: 10px;
+    border: 1px solid #cbd5e1;
+    border-radius: 5px;
+    font-family: inherit;
+}
+
+/* Estados Focus y Hover (UX) */
+input:focus, textarea:focus {
+    outline: 2px solid var(--color-primario);
+    border-color: transparent;
+}
+
+button {
+    background-color: var(--color-primario);
+    color: white;
+    padding: 12px;
+    border: none;
+    border-radius: 5px;
+    cursor: pointer;
+    font-weight: bold;
+    transition: background 0.3s;
+}
+
+button:hover {
+    background-color: #1d4ed8;
+}
+
+/* Multimedia */
+img {
+    border-radius: 50%;
+    border: 4px solid var(--color-primario);
+    display: block;
+    margin: 0 auto 1.5rem;
+}
+
+/* Media Queries (Responsive) */
+@media (max-width: 768px) {
+    nav ul {
+        flex-direction: column;
+        align-items: center;
+    }
+    
+    section {
+        padding: 1rem;
+    }
+}
+
+/* NUEVO: Estilos para la Etapa 3 */
+
+/* Clase para el Modo Oscuro */
+body.dark-mode {
+    --color-fondo: #0f172a;
+    --color-texto: #cbd5e1;
+    --color-secundario: #1e293b;
+}
+
+body.dark-mode section {
+    background-color: #1e293b;
+    border: 1px solid #334155;
+}
+
+body.dark-mode input, 
+body.dark-mode textarea {
+    background-color: #334155;
+    color: white;
+    border-color: #475569;
+}
+
+/* Botones extra en el Header */
+#theme-toggle, #menu-toggle {
+    background: none;
+    font-size: 1.5rem;
+    padding: 5px;
+    margin-left: 10px;
+}
+
+#theme-toggle:hover, #menu-toggle:hover {
+    background-color: rgba(255, 255, 255, 0.1);
+}
+
+#menu-toggle {
+    display: none; /* Se oculta en PC */
+}
+
+/* Menú Hamburguesa (Media Query) */
+@media (max-width: 768px) {
+    #menu-toggle {
+        display: inline-block;
+    }
+    
+    nav ul {
+        display: none; /* Oculto por defecto en móvil */
+        width: 100%;
+    }
+    
+    nav ul.activo {
+        display: flex; /* Se muestra cuando tiene la clase 'activo' */
+    }
+}
